@@ -79,7 +79,7 @@ passthrough = [
 
 # Compiler packages: gcc-mingw-w64-i686 g++-mingw-w64-i686
 [target.i686-pc-windows-gnu]
-image = "ghcr.io/cross-rs/i686-pc-windows-gnu:main"
+image = "ghcr.io/cross-rs/i686-pc-windows-gnu@sha256:665f55cc67e98338db2ece6f69a6ba53df0e2b179b6e3cd6d1524eaf6b708a98"
 pre-build = [
   "apt-get update",
   "DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends --no-install-suggests git cmake make perl pkg-config clang libclang-dev nasm",
@@ -94,7 +94,7 @@ passthrough = [
 
 # Compiler packages: gcc-mingw-w64-x86-64 g++-mingw-w64-x86-64
 [target.x86_64-pc-windows-gnu]
-image = "ghcr.io/cross-rs/x86_64-pc-windows-gnu:main"
+image = "ghcr.io/cross-rs/x86_64-pc-windows-gnu@sha256:faf3c23e786ee681c32737331d76ef1a29d4c1d26f5c219ebd335a3f60d22629"
 pre-build = [
   "apt-get update",
   "DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends --no-install-suggests git cmake make perl pkg-config clang libclang-dev nasm",
