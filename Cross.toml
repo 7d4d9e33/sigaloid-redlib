@@ -37,7 +37,6 @@ passthrough = [
 
 # Compiler packages: gcc-x86-64-linux-gnu g++-x86-64-linux-gnu
 [target.x86_64-unknown-linux-musl]
-image = "ghcr.io/cross-rs/x86_64-unknown-linux-musl:main"
 pre-build = [
   "apt-get update",
   "DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends --no-install-suggests git cmake make perl pkg-config clang libclang-dev",
@@ -54,7 +53,7 @@ passthrough = [
 [target.armv7-unknown-linux-musleabihf]
 pre-build = [
   "apt-get update",
-  "DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends --no-install-suggests  git cmake make perl pkg-config clang libclang-dev",
+  "DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends --no-install-suggests git cmake make perl pkg-config clang libclang-dev",
   "rm -rf /var/cache/apt/*"
 ]
 
@@ -66,7 +65,6 @@ passthrough = [
 
 # Compiler packages: gcc-aarch64-linux-gnu g++-aarch64-linux-gnu
 [target.aarch64-unknown-linux-musl]
-image = "ghcr.io/cross-rs/aarch64-unknown-linux-musl:main"
 pre-build = [
   "apt-get update",
   "DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends --no-install-suggests git cmake make perl pkg-config clang libclang-dev",
@@ -81,7 +79,7 @@ passthrough = [
 
 # Compiler packages: gcc-mingw-w64-i686 g++-mingw-w64-i686
 [target.i686-pc-windows-gnu]
-image = "ghcr.io/cross-rs/i686-pc-windows-gnu:main"
+image = "ghcr.io/cross-rs/i686-pc-windows-gnu@sha256:665f55cc67e98338db2ece6f69a6ba53df0e2b179b6e3cd6d1524eaf6b708a98"
 pre-build = [
   "apt-get update",
   "DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends --no-install-suggests git cmake make perl pkg-config clang libclang-dev nasm",
@@ -96,7 +94,7 @@ passthrough = [
 
 # Compiler packages: gcc-mingw-w64-x86-64 g++-mingw-w64-x86-64
 [target.x86_64-pc-windows-gnu]
-image = "ghcr.io/cross-rs/x86_64-pc-windows-gnu:main"
+image = "ghcr.io/cross-rs/x86_64-pc-windows-gnu@sha256:faf3c23e786ee681c32737331d76ef1a29d4c1d26f5c219ebd335a3f60d22629"
 pre-build = [
   "apt-get update",
   "DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends --no-install-suggests git cmake make perl pkg-config clang libclang-dev nasm",
