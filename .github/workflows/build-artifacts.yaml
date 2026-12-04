@@ -118,9 +118,7 @@ jobs:
         with:
           name: redlib-${{ matrix.profile }}-${{ matrix.target }}
           path: |
-            target/${{ matrix.target }}/release/redlib
-            target/${{ matrix.target }}/release/redlib.exe
-            target/${{ matrix.target }}/debug/redlib
-            target/${{ matrix.target }}/debug/redlib.exe
+            target/${{ matrix.target }}/${{ matrix.profile }}/redlib
+            target/${{ matrix.target }}/${{ matrix.profile }}/redlib.exe
           compression-level: 9
           if-no-files-found: error
